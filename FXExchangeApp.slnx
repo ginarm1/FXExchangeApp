@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="FXExchangeConsoleApp/FXExchangeConsoleApp.csproj" />
+    <Project Path="FXExchangeWebApp/FXExchangeWebApp.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="FXExchangeConsoleAppTests/FXExchangeConsoleAppTests.csproj" />
+    <Project Path="FXExchangeWebAppTests/FXExchangeWebAppTests.csproj" />
+  </Folder>
+</Solution>
